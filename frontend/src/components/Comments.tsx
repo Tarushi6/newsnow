@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { AuthUser, clearReaderAuth, getReaderAuth, login, register, setReaderAuth } from "@/lib/admin";
 import { timeAgo } from "@/lib/format";
 
-const API = process.env.NEXT_PUBLIC_API_URL ?? "http://127.0.0.1:8080";
+const API = process.env.NEXT_PUBLIC_API_URL ?? "https://newsnow-covi.onrender.com";
 
 type CommentItem = { id: number; author: string; body: string; createdAt: string; mine: boolean };
 type CommentPage = { content: CommentItem[]; hasMore: boolean; total: number };

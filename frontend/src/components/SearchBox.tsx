@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-const API = process.env.NEXT_PUBLIC_API_URL ?? "http://127.0.0.1:8080";
+const API = process.env.NEXT_PUBLIC_API_URL ?? "https://newsnow-covi.onrender.com";
 
 type Suggestion = { title: string; slug: string; category: string };
 
