@@ -1,0 +1,11 @@
+{
+  "title": "My First Breaking Story",
+  "summary": "Testing.",
+  "body": "Full article body.",
+  "authorName": "Tarushi Madan",
+  "categorySlug": "tech",
+  "breaking": true,
+  "featured": true,
+  "stateCode": "CA",
+  "publish": true
+}
